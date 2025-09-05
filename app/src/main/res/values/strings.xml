@@ -2,4 +2,6 @@
     <string name="app_name">Lab25</string>
     <string name="new_books">Новые</string>
     <string name="old_books">Прочитанные</string>
+    <string name="title">Название</string>
+    <string name="author">Автор</string>
 </resources>
