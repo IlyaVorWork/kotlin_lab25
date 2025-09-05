@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding">20dp</dimen>
+    <dimen name="littlePadding">8dp</dimen>
+    <dimen name="iconMargin">8dp</dimen>
+    <dimen name="floatingButtonMargin">16dp</dimen>
+</resources>
